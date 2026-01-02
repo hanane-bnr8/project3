@@ -1,0 +1,142 @@
+*{
+    padding:0;
+    margin:0 ;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rgb(112, 211, 250);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    flex-wrap: wrap;
+    width: 320px;
+    min-height: 500px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+    padding: 40px;
+    background-color: rgb(255, 255, 255);
+
+}
+
+.container::before{
+    content:"";
+    margin: 0;
+    position: absolute;
+    background-image:  url(image/2e543626-d4c6-41a3-83fd-a3a2f68fc8f9.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 100%;
+    height: 30%;
+    top: 0;
+    left: 0;
+    border-top-left-radius:20px;
+    border-top-right-radius:20px;
+
+}
+
+.title{
+    margin-top:150px ;
+
+    font-size: x-large;
+    font-family:sans-serif;
+    font-weight: 700;
+    
+}
+
+#text{
+    
+    margin-top:20px ;
+    color: gray;
+    font-size: 14px;
+    text-align: center;
+}
+
+.plan{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px -20px;
+    width: 110%;
+    height: auto;
+    padding: 20px 3px;
+    background-color: rgb(219, 240, 251);
+    border-radius: 10px;
+    
+}
+
+.icon{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 20px;
+    width: 20px;
+    border-radius: 50%;
+    background-color: rgb(144, 195, 250);
+    padding: 17px;
+    color: blue;
+     margin-left: -15px;
+
+}
+
+.text2{
+    width: 50%;
+    height: 30px;
+    padding: 0;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    margin-left: 20px;
+   
+}
+.price{
+    color:gray;
+}
+.anualplan{
+    font-size: small;
+    font-family:sans-serif;
+    font-weight: 600;
+}
+.url{
+    font-size: 13px;
+   margin-right: -20px;
+   font-weight: 200;
+    
+   
+}
+a{
+    color: rgb(83, 83, 234);
+}
+
+.payement{
+    
+    width: 100%;
+    text-align: center;
+    height: auto;
+    background-color: blue;
+    padding: 20px 40px;
+    border-radius: 20px;
+    color: white;
+    box-shadow: 0 0 20px 5px rgba(173, 216, 230, 0.8);
+    border: none;
+    cursor: pointer;
+}
+.payement:hover{
+    opacity: 0,8;
+}
+#last{
+    margin-top: 20px;
+    color: gray;
+    background-color: white;
+    border: none;
+}
